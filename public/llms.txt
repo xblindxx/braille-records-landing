@@ -1,0 +1,20 @@
+# Braille Records
+
+> Braille Records is an independent electronic music label and catalog: 109 releases (56 albums, 38 EPs, 15 singles) across house, trance, drum & bass, dubstep, future bass, game remixes, soundtracks, hip hop, synthwave and more. The music is 100% AI-free, made by real producers, led by the artist bLiNd. Everything is sold and streamed on Bandcamp, and the site https://www.remixhype.com is the front door to the whole catalog.
+
+Key facts:
+- Artist/label owner: bLiNd. Other artists on the label include Matty Phoog, Steven Silo, Doc Marty, MCHNWRLD, Soul-E-Vibes and Vega Projekt.
+- Music is 100% AI-free.
+- Many releases are pay-what-you-want on Bandcamp. Bandcamp requires a $1 minimum donation to add a release to your Bandcamp account; otherwise a release can only be downloaded as a zip file.
+- YouTube and Twitch friendly: creators may use bLiNd's original tracks in videos and streams as long as they link back to https://solo.to/blindedm or https://www.remixhype.com.
+
+## Start here
+- [Full catalog, filterable by genre](https://www.remixhype.com/): every release with its genre, year and Bandcamp link.
+- [Free album: 101%](https://braillerecords.com/album/101): a DJ mix plus game remixes, free on Bandcamp.
+- [bLiNd Remix Anthology, $25](https://blindedm.com/blind-remix-anthology): bLiNd remixes from 2002 to 2021.
+- [Braille Records subscription](https://braillerecords.com/subscribe): new releases plus 15% off CDs, vinyl and cassettes.
+- [Complete bundle, $97](https://blindedm.com/braille-records-all-releases-bundle): all 109 releases plus about 200 unreleased songs, 28 years of music from 1998 to 2026, 1,100+ tracks.
+
+## Optional
+- [Full catalog list for AI systems](https://www.remixhype.com/llms-full.txt): every release with artist, year, genres and link.
+- [Follow Braille Records on Bandcamp](https://braillerecords.com/)
