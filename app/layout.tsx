@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { releases } from "@/lib/releases";
 import { TrackingConsent } from "@/components/tracking-consent";
+import { Analytics } from "@vercel/analytics/next";
 
 const releaseCount = releases.length;
 const title = "Braille Records — You Have Just Found The Electronic Underground";
@@ -65,6 +66,9 @@ export default function RootLayout({
       <body className="bg-[#07070a] text-[#f2f0ea] antialiased">
         {children}
         <TrackingConsent />
+        {/* Vercel Web Analytics: cookieless visit counts, independent of the
+            Meta consent banner. Turn it on in Vercel > project > Analytics. */}
+        <Analytics />
       </body>
     </html>
   );
